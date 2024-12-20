@@ -4,6 +4,6 @@ This repository outlines one of several projects related to our efforts to ident
 
 Below is a summary of the project, and the sidebar to the the right allows you to explore each step if the process further; linking to additional data, tables, and other overviews we might only reference below.
 
-To get an overview of the READDI-AViDD project please read the [Rules of Participation]() and [Origins of the Project]().
+To get an overview of the READDI-AViDD project please read the [Rules of Participation](https://github.com/StructuralGenomicsConsortium/CNP41-DENVRdRp-ASMS-HTS/wiki/Rules-of-Participation) and [Origins of the Project](https://github.com/StructuralGenomicsConsortium/CNP41-DENVRdRp-ASMS-HTS/wiki/Origins-of-this-Project).
 
-You can also explore [Other Repositories]() related to Dengue RdRp campaign.
+You can also explore [Other Repositories](https://github.com/StructuralGenomicsConsortium/CNP41-DENVRdRp-ASMS-HTS/wiki/Other-repositories) related to Dengue RdRp campaign.
