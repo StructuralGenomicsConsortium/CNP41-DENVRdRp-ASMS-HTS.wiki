@@ -26,6 +26,14 @@ The antiviral activity studies are performed by Dr Jessica Smith in the lab of [
 
 Additional test on human cell lines were performed by Heather M Froggatt, Yeepeng Chan, and Audrey K Williams in the lab of [Prof Ralph Baric](https://sph.unc.edu/adv_profile/ralph-s-baric-phd/) at UNC Gillings School of Global Public Health.
 
+
+## ASMS  
+This screen was performed at [SGC Toronto](https://www.thesgc.org/scientists/groups/toronto):  
+
+**Principal Investigators**: Levon Halabelian & Hui Peng   
+**ASMS screening was performed by**: Xiaoyun Wang & Jianxian Sun
+
+
 ## Additional support
 Dr Peter Brown, University North Carolina Chapel Hill, Chemical Probes manager - [@toluene44](https://github.com/toluene44)
 
