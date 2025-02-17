@@ -30,7 +30,7 @@ Additional test on human cell lines were performed by Heather M Froggatt, Yeepen
 ## ASMS  
 This screen was performed at [SGC Toronto](https://www.thesgc.org/scientists/groups/toronto):  
 
-**Principal Investigators**: Levon Halabelian & Hui Peng   
+**Principal Investigators**: [Prof. Levon Halabelian](https://www.thesgc.org/profile/toronto/halabelian) & [Dr Hui Peng](https://www.thesgc.org/profile/toronto/peng)     
 **ASMS screening was performed by**: Xiaoyun Wang & Jianxian Sun
 
 
